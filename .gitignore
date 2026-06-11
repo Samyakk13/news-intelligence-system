@@ -1,0 +1,9 @@
+secret_key.py
+news-env/
+__pycache__/
+*.pyc
+.env
+chroma_db*/
+news_intelligence/
+.DS_Store
+*.ipynb_checkpoints
